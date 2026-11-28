@@ -1,1 +1,1 @@
-Permitirá registrar tareas, consultar las tareas guardadas y marcarlas como completadas utilizando Solana.
+Permitirá registrar tareas, consultar las tareas guardadas y marcarlas como completadas utilizando Solana
